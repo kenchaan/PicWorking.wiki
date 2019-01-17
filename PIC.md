@@ -11,7 +11,7 @@
     - Timer0 : 8 bit
     - Timer1 : 16 bit
     - Timer2 : 8 bit
-- [882/883/884/886/887](https://github.com/kenchaan/PicWorking/wiki/Specifications/PIC/14291f.pdf)
+- [882/883/884/886/887](https://github.com/kenchaan/PicWorking/wiki/Specifications/PIC/41291f.pdf)
   - 882/883/886 : 24 I/O pins
     - 11 analog input pins(10 bit)
   - 884/887 : 35 I/O pins
