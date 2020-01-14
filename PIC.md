@@ -24,5 +24,5 @@
     - SPI
     - I2C
 
-
 ## 12F family
+- [1822/1823](https://github.com/kenchaan/PicWorking/wiki/Specifications/PIC/PIC12F1822_PIC12LF1822_PIC16F1823_PIC16LF1823.pdf)
